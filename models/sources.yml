@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: USER_DB_GOPHER
+    schema: raw
+    tables:
+      - name: user_session_channel
+        identifier: user_session_channel
+      - name: session_timestamp
+        identifier: session_timestamp
